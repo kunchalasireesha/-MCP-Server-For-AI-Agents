@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "coding-challenges": {
+      "command": "go",
+      "args": [
+        "run",
+        "/Users/sireeshakunchala/Documents/Projects/-MCP-Server-For-AI-Agents/main.go"
+      ]
+    }
+  }
+}
